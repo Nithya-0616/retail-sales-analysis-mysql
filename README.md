@@ -117,3 +117,18 @@ Through data exploration, aggregation, customer segmentation, and advanced SQL t
 The findings can help businesses understand their sales performance, identify opportunities for improvement, and support data-driven decision-making.
 
 ## 📁 Project Files
+RETAIL ANALYSIS DATA.sql – SQL queries used for data exploration and analysis.
+
+retail_sales_dataset.csv – Dataset used for the project.
+
+README.md – Project documentation.
+
+👩‍💻 Author
+
+Nithya Sreenath
+
+LinkedIn: Connect with me
+
+GitHub: View my GitHub profile
+
+Portfolio: View my Portfolio
