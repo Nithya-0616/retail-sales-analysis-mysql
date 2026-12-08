@@ -127,8 +127,8 @@ README.md – Project documentation.
 
 Nithya Sreenath
 
-LinkedIn: Connect with me
+LinkedIn: https://www.linkedin.com/in/nithyasreenath/
 
-GitHub: View my GitHub profile
+GitHub: https://github.com/Nithya-0616
 
-Portfolio: View my Portfolio
+Portfolio: https://portfolio-rho-liard-50.vercel.app/
